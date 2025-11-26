@@ -21,6 +21,6 @@ This project focuses on replicating the layout, structure, and basic UI of Amazo
 
 ## 🛠️ Tech Stack
 
--HTML5
+- HTML5
 
 - CSS3
